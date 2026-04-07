@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人官方网站</title>
+    <meta name="description" content="个人品牌展示、作品集、简历、博客、联系入口">
+    <meta name="keywords" content="前端开发,个人网站,作品集,简历,技术博客">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav id="navbar" class="navbar">
+        <div class="container">
+            <a href="#hero" class="logo">个人网站</a>
+            <ul class="nav-links">
+                <li><a href="#hero">首页</a></li>
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#skills">技能栈</a></li>
+                <li><a href="#projects">项目</a></li>
+                <li><a href="#resume">简历</a></li>
+                <li><a href="#contact">联系我</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="menu-toggle" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 首屏 -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-image">
+                    <img src="https://via.placeholder.com/200" alt="个人头像">
+                </div>
+                <h1>张三</h1>
+                <p class="job-title">前端开发工程师</p>
+                <p class="slogan">专注于构建高质量的用户界面和交互体验</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">查看作品集</a>
+                    <a href="#resume" class="btn secondary-btn">下载简历</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>关于我</h2>
+            <div class="about-content">
+                <div class="about-info">
+                    <p class="about-description">我是一名前端开发工程师，拥有3年的开发经验，专注于构建响应式、高性能的Web应用。我热爱学习新技术，善于解决复杂问题，并且具有良好的团队协作能力。</p>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>26岁</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>北京</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-briefcase"></i>
+                            <span>求职中</span>
+                        </div>
+                    </div>
+                    <div class="education">
+                        <h3>教育背景</h3>
+                        <div class="education-item">
+                            <h4>北京大学</h4>
+                            <p>计算机科学与技术 | 本科</p>
+                            <p>2016 - 2020</p>
+                        </div>
+                    </div>
+                    <div class="strengths">
+                        <h3>核心优势</h3>
+                        <div class="strength-tags">
+                            <span class="tag">负责</span>
+                            <span class="tag">学习快</span>
+                            <span class="tag">抗压</span>
+                            <span class="tag">执行力强</span>
+                            <span class="tag">团队协作</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能栈 -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2>技能栈</h2>
+            <div class="skills-categories">
+                <div class="skill-category">
+                    <h3>专业技能</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>HTML/CSS</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-bar" style="width: 95%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>JavaScript</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-bar" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Vue.js</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-bar" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>React</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-bar" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>开发工具</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Git</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-bar" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>Webpack</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-bar" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>VS Code</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-bar" style="width: 95%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>软技能</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>沟通能力</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-bar" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>问题解决</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-bar" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span>团队协作</span>
+                                <span>88%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-bar" style="width: 88%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目经历 -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>项目经历</h2>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="frontend">前端</button>
+                <button class="filter-btn" data-filter="backend">后端</button>
+                <button class="filter-btn" data-filter="fullstack">全栈</button>
+            </div>
+            <div class="project-grid">
+                <div class="project-card" data-category="frontend">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250" alt="项目封面">
+                    </div>
+                    <div class="project-content">
+                        <h3>电商网站前端重构</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Element Plus</span>
+                        </div>
+                        <p class="project-description">使用Vue 3和TypeScript重构现有电商网站，提升用户体验和页面性能。</p>
+                        <div class="project-links">
+                            <a href="#" class="link-btn">在线演示</a>
+                            <a href="#" class="link-btn">源码地址</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="fullstack">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250" alt="项目封面">
+                    </div>
+                    <div class="project-content">
+                        <h3>个人博客系统</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                        <p class="project-description">全栈开发的个人博客系统，支持文章发布、评论和标签管理。</p>
+                        <div class="project-links">
+                            <a href="#" class="link-btn">在线演示</a>
+                            <a href="#" class="link-btn">源码地址</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="backend">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250" alt="项目封面">
+                    </div>
+                    <div class="project-content">
+                        <h3>API接口服务</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">JWT</span>
+                        </div>
+                        <p class="project-description">为移动应用开发的RESTful API接口服务，包含用户认证和数据管理功能。</p>
+                        <div class="project-links">
+                            <a href="#" class="link-btn">在线演示</a>
+                            <a href="#" class="link-btn">源码地址</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 简历 -->
+    <section id="resume" class="resume">
+        <div class="container">
+            <h2>工作经历</h2>
+            <div class="resume-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2021 - 至今</div>
+                    <div class="timeline-content">
+                        <h3>前端开发工程师</h3>
+                        <h4>ABC科技有限公司</h4>
+                        <ul class="timeline-details">
+                            <li>负责公司官网和内部系统的前端开发</li>
+                            <li>使用Vue.js和React构建响应式Web应用</li>
+                            <li>优化页面性能，提升用户体验</li>
+                            <li>参与产品需求分析和技术方案设计</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2020 - 2021</div>
+                    <div class="timeline-content">
+                        <h3>前端开发实习生</h3>
+                        <h4>XYZ互联网公司</h4>
+                        <ul class="timeline-details">
+                            <li>协助开发公司电商平台前端页面</li>
+                            <li>学习并应用现代前端技术栈</li>
+                            <li>参与代码审查和测试工作</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="resume-download">
+                <a href="#" class="btn primary-btn">下载简历</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>联系我</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>138****8888</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>zhangsan@example.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <a href="#">github.com/zhangsan</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-juejin"></i>
+                        <a href="#">juejin.cn/user/123456</a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>留言</h3>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">姓名</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">联系方式</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">留言内容</label>
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn primary-btn">提交</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 返回顶部按钮 -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
